@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hello there, I'm WolfBowman ☕
 
-<!--
-**WolfBowman/WolfBowman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend engineer · native Swedish, learning Danish
 
-Here are some ideas to get you started:
+**Tech I use:** `Ruby` · `Python & Django` · `Python & SQL` · `Java` · `Swift & iOS` · `PHP`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Languages
+
+- Speaks Croatian
+
+### About me
+
+- 🌱 Learning Korean and Bulgarian
+- 💬 Ask me about Linux
